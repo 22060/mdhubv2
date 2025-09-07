@@ -1,0 +1,218 @@
+[
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o CMakeFiles\\mdhubv2.dir\\Core\\Src\\main.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\main.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\main.c",
+  "output": "CMakeFiles\\mdhubv2.dir\\Core\\Src\\main.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o CMakeFiles\\mdhubv2.dir\\Core\\Src\\stm32g0xx_it.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\stm32g0xx_it.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\stm32g0xx_it.c",
+  "output": "CMakeFiles\\mdhubv2.dir\\Core\\Src\\stm32g0xx_it.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o CMakeFiles\\mdhubv2.dir\\Core\\Src\\stm32g0xx_hal_msp.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\stm32g0xx_hal_msp.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\stm32g0xx_hal_msp.c",
+  "output": "CMakeFiles\\mdhubv2.dir\\Core\\Src\\stm32g0xx_hal_msp.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o CMakeFiles\\mdhubv2.dir\\Core\\Src\\sysmem.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\sysmem.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\sysmem.c",
+  "output": "CMakeFiles\\mdhubv2.dir\\Core\\Src\\sysmem.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o CMakeFiles\\mdhubv2.dir\\Core\\Src\\syscalls.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\syscalls.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\syscalls.c",
+  "output": "CMakeFiles\\mdhubv2.dir\\Core\\Src\\syscalls.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -x assembler-with-cpp -MMD -MP -g -o CMakeFiles\\mdhubv2.dir\\startup_stm32g0b1xx.s.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\startup_stm32g0b1xx.s",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\startup_stm32g0b1xx.s",
+  "output": "CMakeFiles\\mdhubv2.dir\\startup_stm32g0b1xx.s.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-g++.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -fno-rtti -fno-exceptions -fno-threadsafe-statics -O0 -g3 -std=c++17 -o CMakeFiles\\mdhubv2.dir\\Core\\Src\\user\\loop.cpp.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\user\\loop.cpp",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\user\\loop.cpp",
+  "output": "CMakeFiles\\mdhubv2.dir\\Core\\Src\\user\\loop.cpp.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Core\\Src\\system_stm32g0xx.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\system_stm32g0xx.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Core\\Src\\system_stm32g0xx.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Core\\Src\\system_stm32g0xx.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_adc.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_adc.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_adc.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_adc.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_adc_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_adc_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_adc_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_adc_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_adc.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_adc.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_adc.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_adc.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_rcc.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_rcc.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_rcc.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_rcc.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_rcc_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_rcc_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_rcc_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_rcc_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_rcc.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_rcc.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_rcc.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_rcc.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_flash.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_flash.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_flash.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_flash.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_flash_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_flash_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_flash_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_flash_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_gpio.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_gpio.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_gpio.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_gpio.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_dma.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_dma.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_dma.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_dma.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_dma_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_dma_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_dma_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_dma_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pwr.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pwr.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pwr.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pwr.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pwr_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pwr_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pwr_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pwr_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_cortex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_cortex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_cortex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_cortex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_exti.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_exti.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_exti.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_exti.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_fdcan.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_fdcan.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_fdcan.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_fdcan.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_i2c.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_i2c.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_i2c.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_i2c.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_i2c_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_i2c_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_i2c_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_i2c_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_spi.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_spi.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_spi.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_spi.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_spi_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_spi_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_spi_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_spi_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_tim.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_tim.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_tim.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_tim.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_tim_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_tim_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_tim_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_tim_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_uart.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_uart.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_uart.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_uart.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_uart_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_uart_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_uart_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_uart_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pcd.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pcd.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pcd.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pcd.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pcd_ex.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pcd_ex.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pcd_ex.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_hal_pcd_ex.c.obj"
+},
+{
+  "directory": "C:/Users/kojor_fyn5sjo/Documents/hubv2/build/Debug",
+  "command": "C:\\ST\\STM32CubeCLT_1.18.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DDEBUG -DSTM32G0B1xx -DUSE_HAL_DRIVER -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Core/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Device/ST/STM32G0xx/Include -IC:/Users/kojor_fyn5sjo/Documents/hubv2/Drivers/CMSIS/Include  -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -mcpu=cortex-m0plus  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -o cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_usb.c.obj -c C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_usb.c",
+  "file": "C:\\Users\\kojor_fyn5sjo\\Documents\\hubv2\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_usb.c",
+  "output": "cmake\\stm32cubemx\\CMakeFiles\\STM32_Drivers.dir\\__\\__\\Drivers\\STM32G0xx_HAL_Driver\\Src\\stm32g0xx_ll_usb.c.obj"
+}
+]
